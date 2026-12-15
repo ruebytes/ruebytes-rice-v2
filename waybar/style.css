@@ -1,0 +1,33 @@
+@define-color bg #050607;
+@define-color fg #DCE5E3;
+@define-color muted #596367;
+@define-color accent #A9F5F2;
+@define-color urgent #D99595;
+
+* {
+    font-family: "CaskaydiaCove Nerd Font", monospace;
+    font-size: 12px;
+    font-weight: bold;
+    min-height: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar { background-color: @bg; color: @fg; }
+#custom-rue { color: @accent; padding: 0 10px; }
+#workspaces button {
+    padding: 0 3px;
+    color: @fg;
+    background: transparent;
+    border-bottom: 2px solid @bg;
+}
+#workspaces button.active { color: @accent; border-bottom: 2px solid @accent; }
+#workspaces button.empty { color: @muted; }
+#workspaces button.empty.active { color: @accent; border-bottom: 2px solid @accent; }
+#workspaces button.urgent { color: @urgent; }
+button:hover { background: transparent; box-shadow: inset 0 -2px @fg; }
+#cpu, #memory, #pulseaudio, #clock { padding: 0 8px; color: @fg; }
+#custom-sep { color: @muted; padding: 0 2px; }
+#clock { color: @accent; padding-right: 12px; }

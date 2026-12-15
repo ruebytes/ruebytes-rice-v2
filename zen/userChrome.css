@@ -1,0 +1,66 @@
+/* =========================================
+   /rue — Zen Browser
+   Obsidian / Graphite / Ice Cyan
+   ========================================= */
+:root {
+    --rue-bg: #050607 !important;
+    --rue-panel: #0B0E10 !important;
+    --rue-surface: #171A1C !important;
+    --rue-border: #30383B !important;
+    --rue-text: #DCE5E3 !important;
+    --rue-muted: #596367 !important;
+    --rue-accent: #A9F5F2 !important;
+    --ui-font: "CaskaydiaCove Nerd Font", monospace !important;
+    --toolbar-bgcolor: var(--rue-bg) !important;
+    --toolbar-color: var(--rue-text) !important;
+    --lwt-accent-color: var(--rue-bg) !important;
+    --lwt-text-color: var(--rue-text) !important;
+}
+* { font-family: var(--ui-font) !important; border-radius: 0 !important; }
+#navigator-toolbox, #TabsToolbar, #nav-bar, #PersonalToolbar, #titlebar, #sidebar-box {
+    background: var(--rue-bg) !important;
+    color: var(--rue-text) !important;
+    border-color: var(--rue-border) !important;
+    box-shadow: none !important;
+}
+#navigator-toolbox { border-bottom: 1px solid var(--rue-border) !important; }
+.tabbrowser-tab { color: var(--rue-muted) !important; border-left: 1px solid var(--rue-border) !important; }
+.tabbrowser-tab:first-child { border-left: none !important; }
+.tab-background { background: transparent !important; box-shadow: none !important; }
+.tabbrowser-tab[selected] { color: var(--rue-accent) !important; }
+.tabbrowser-tab[selected] .tab-background {
+    background: var(--rue-surface) !important;
+    box-shadow: inset 0 -2px var(--rue-accent) !important;
+}
+.tab-label { font-weight: 600 !important; }
+#urlbar-background, #searchbar {
+    background: var(--rue-panel) !important;
+    border: 1px solid var(--rue-border) !important;
+    box-shadow: none !important;
+}
+#urlbar[focused] #urlbar-background { border-color: var(--rue-accent) !important; }
+#urlbar-input, #urlbar-scheme, .searchbar-textbox { color: var(--rue-text) !important; }
+.urlbarView, .urlbarView-body-inner { background: var(--rue-panel) !important; color: var(--rue-text) !important; }
+.urlbarView-row[selected] { background: var(--rue-surface) !important; color: var(--rue-accent) !important; }
+menupopup, panel, .panel-arrowcontent, .popup-internal-box, #appMenu-popup, #unified-extensions-panel {
+    background: var(--rue-panel) !important;
+    color: var(--rue-text) !important;
+    border: 1px solid var(--rue-border) !important;
+}
+menuitem:hover, menu:hover, .subviewbutton:hover, toolbarbutton:hover {
+    background: var(--rue-surface) !important;
+    color: var(--rue-accent) !important;
+}
+toolbarbutton { color: var(--rue-text) !important; }
+findbar, .findbar-container {
+    background: var(--rue-panel) !important;
+    color: var(--rue-text) !important;
+    border-color: var(--rue-border) !important;
+}
+#sidebar-box, #sidebar-header, #sidebar-search-container {
+    background: var(--rue-bg) !important;
+    color: var(--rue-text) !important;
+}
+#downloadsPanel, #downloadsPanel-mainView { background: var(--rue-panel) !important; color: var(--rue-text) !important; }
+#nav-bar, #TabsToolbar { --toolbarbutton-inner-padding: 7px !important; }
+#navigator-toolbox, toolbar, panel { box-shadow: none !important; }

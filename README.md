@@ -20,7 +20,6 @@ This repo is the config dump for the setup I actually use. Take whatever you wan
 - GTK 3 and GTK 4 — desktop appearance
 - Ranger — terminal file manager
 - Zen — standalone userChrome.css
-- Wallpaper — stealth.webp
 - Shell — Zsh config
 
 ## Notes

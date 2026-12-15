@@ -1,0 +1,27 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 0,
+    "exclusive": true,
+    "fixed-center": true,
+    "modules-left": ["custom/rue", "hyprland/workspaces", "custom/sep#left"],
+    "modules-center": [],
+    "modules-right": ["cpu", "custom/sep#cpu", "memory", "custom/sep#memory", "pulseaudio", "custom/sep#clock", "clock"],
+    "custom/rue": { "format": "/rue", "tooltip": false },
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "on-click": "activate",
+        "disable-scroll": true,
+        "all-outputs": false,
+        "persistent-workspaces": { "DP-1": [1, 2, 3, 4, 5, 6, 7, 8, 9] }
+    },
+    "custom/sep#left": { "format": "|", "interval": "once", "tooltip": false },
+    "cpu": { "interval": 2, "format": "CPU {usage}%", "tooltip": false },
+    "memory": { "interval": 5, "format": "RAM {percentage}%", "tooltip": false },
+    "pulseaudio": { "format": "VOL {volume}%", "format-muted": "VOL muted", "scroll-step": 5, "tooltip": false },
+    "custom/sep#cpu": { "format": "|", "interval": "once", "tooltip": false },
+    "custom/sep#memory": { "format": "|", "interval": "once", "tooltip": false },
+    "custom/sep#clock": { "format": "|", "interval": "once", "tooltip": false },
+    "clock": { "interval": 1, "format": "{:%I:%M %p}", "tooltip-format": "{:%A, %B %d, %Y}" }
+}
